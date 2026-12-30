@@ -1,5 +1,5 @@
 
-#import numpy
+#import numpy lib
 import numpy as np
 
 #crearing array
@@ -11,10 +11,10 @@ print("array dimension",arr.ndim)
 print("array shape",arr.shape)
 print("array size",arr.size)
 
-#indexing
+#indexing 
 print("first ele",arr[0])
 print("last ele",arr[-1])
-print("slicing",arr[1:4])
+print("slicing",arr[1:4])#slicing
 
 #statistics
 print("mean",np.mean(arr))
@@ -26,5 +26,5 @@ print("standard deviation",np.std(arr))
 
 #reshaping
 arr=np.array([10,20,30,40,50,60])
-arr1=arr.reshape(2,3)
+arr1=arr.reshape(2,3) #2rows and 3 columns
 print("reshaped array",arr1)
