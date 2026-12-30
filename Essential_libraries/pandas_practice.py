@@ -15,8 +15,8 @@ print("dataframe",b)
 print("dataframe shape",b.shape)
 print("dataframe info",b.info())
 print("dataframe describe",b.describe())
-print("dataframe head",b.head())
-print("dataframe tail",b.tail())
+print("dataframe head",b.head())#first 5 rows
+print("dataframe tail",b.tail())#last 5 rows
 print("dataframe indexing",b['Name'])
 print("dataframe slicing",b[0:2])#slicing
 print("dataframe filtering",b[b['Age']>30])#filtering
